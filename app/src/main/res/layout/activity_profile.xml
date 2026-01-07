@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@drawable/profile">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Foto Profil -->
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/circle_background"
+            android:clipToOutline="true"
+            android:src="@drawable/ic_user"
+            android:contentDescription="@null" />
+
+        <!-- Nama -->
+        <TextView
+            android:id="@+id/txtNama"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Administrator"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <!-- Email -->
+        <TextView
+            android:id="@+id/txtEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="administrator@gmail.com"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp" />
+
+        <!-- Nomor HP -->
+        <TextView
+            android:id="@+id/txtNoHp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="089604154132"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp" />
+
+        <!-- Alamat -->
+        <TextView
+            android:id="@+id/txtAlamat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bintaro, Tangerang Selatan"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp"
+            android:gravity="center" />
+
+        <!-- Tombol Edit -->
+        <Button
+            android:id="@+id/btnEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Profil"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>
